@@ -2,6 +2,8 @@ public class Sklad {
     int trasy;
     int baliky;
     int pripravKanistry;
+    int expectedDeliveries;
+    int odeslaneDeliveries;
 
 
     public void addTrasa(){
@@ -36,5 +38,21 @@ public class Sklad {
 
     public void setPripravKanistry(int pripravKanistry) {
         this.pripravKanistry = pripravKanistry;
+    }
+
+    public int getExpectedDeliveries() {
+        return expectedDeliveries;
+    }
+
+    public void setExpectedDeliveries(int expectedDeliveries) {
+        this.expectedDeliveries = expectedDeliveries;
+    }
+
+    public int getOdeslaneDeliveries() {
+        return odeslaneDeliveries;
+    }
+
+    public void setOdeslaneDeliveries(int odeslaneDeliveries) {
+        this.odeslaneDeliveries = odeslaneDeliveries;
     }
 }
