@@ -9,5 +9,8 @@ public abstract class Pracovnik {
         this.name = name;
         this.sklad = sklad;
     }
+
+    protected Pracovnik() {
+    }
 }
 

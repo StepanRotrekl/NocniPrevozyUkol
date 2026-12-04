@@ -4,7 +4,7 @@ void main() {
 
     int pocetPrevozu=0;
     boolean ok = true;
-    Sklad sklad = new Sklad();
+
 
 
     while (ok) {
@@ -17,7 +17,7 @@ void main() {
             System.out.println("Zadanej počet nespadá do intervalu [1-30]");
         }
     }
-
+    Sklad sklad = new Sklad(pocetPrevozu);
 
 
     ArrayList<Thread> delnici = new ArrayList();
