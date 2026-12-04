@@ -4,6 +4,8 @@ public class Sklad {
     int pripravKanistry;
     int expectedDeliveries;
     int odeslaneDeliveries;
+    boolean dokoncenoDelivery = false;
+    int originalDeliveries = expectedDeliveries;
 
 
     public synchronized void addTrasa(){
@@ -35,6 +37,7 @@ public class Sklad {
         notifyAll();
     }
     public synchronized void addDeliveries(){
+        if(odeslaneDeliveries == expectedDeliveries){}
         odeslaneDeliveries++;
         notifyAll();
     }
@@ -84,5 +87,9 @@ public class Sklad {
 
     public void setOdeslaneDeliveries(int odeslaneDeliveries) {
         this.odeslaneDeliveries = odeslaneDeliveries;
+    }
+
+    public Sklad(int expectedDeliveries) {
+        this.expectedDeliveries = expectedDeliveries;
     }
 }
