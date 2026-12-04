@@ -23,6 +23,18 @@ void main() {
     ArrayList<Thread> delnici = new ArrayList();
     delnici.add(new Thread(new Kuryr("Pepa", sklad)));
 
+    for(Thread t:delnici){
+        t.start();
+    }
+
+    for (Thread t : delnici) {
+        try {
+            t.join();
+        } catch (InterruptedException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
 
 
 
