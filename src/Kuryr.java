@@ -1,4 +1,5 @@
 public class Kuryr extends Pracovnik implements Runnable {
+    int odpocetPauzy;
 
     public Kuryr(String name, Sklad sklad) {
         super(name, sklad);
@@ -6,6 +7,8 @@ public class Kuryr extends Pracovnik implements Runnable {
 
     @Override
     public void run() {
+
+
 
     }
 }

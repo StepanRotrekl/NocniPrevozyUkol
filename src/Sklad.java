@@ -14,7 +14,6 @@ public class Sklad {
         pripravKanistry++;
     }
 
-
     public int getTrasy() {
         return trasy;
     }
