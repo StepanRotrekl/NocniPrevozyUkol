@@ -6,30 +6,41 @@ public class Sklad {
     int odeslaneDeliveries;
 
 
-    public void addTrasa(){
+    public synchronized void addTrasa(){
         trasy++;
+        notifyAll();
+        System.out.println("Trasa přidána");
     }
-    public void addBaliky(){
+    public synchronized void addBaliky(){
         baliky++;
+        notifyAll();
+        System.out.println("Balík přidána");
     }
-    public void addPripravKanistry(){
+    public synchronized void addPripravKanistry(){
         pripravKanistry++;
+        notifyAll();
+        System.out.println("Kanistr přidána");
     }
 
-    public void removeTrasa(){
+    public synchronized void removeTrasa(){
         trasy--;
+        notifyAll();
     }
-    public void removeBaliky(){
+    public synchronized void removeBaliky(){
         baliky--;
+        notifyAll();
     }
-    public void removePripravKanistry(){
+    public synchronized void removePripravKanistry(){
         pripravKanistry--;
+        notifyAll();
     }
-    public void addDeliveries(){
+    public synchronized void addDeliveries(){
         odeslaneDeliveries++;
+        notifyAll();
     }
-    public void removeDeliveries(){
+    public synchronized void removeDeliveries(){
         expectedDeliveries--;
+        notifyAll();
     }
 
 
