@@ -4,6 +4,9 @@ void main() {
 
     int pocetPrevozu=0;
     boolean ok = true;
+    Sklad sklad = new Sklad();
+
+
     while (ok) {
         System.out.println("Jaký je počet převozů");
         pocetPrevozu = sc.nextInt();
@@ -14,6 +17,14 @@ void main() {
             System.out.println("Zadanej počet nespadá do intervalu [1-30]");
         }
     }
+
+
+
+    ArrayList<Thread> delnici = new ArrayList();
+    delnici.add(new Thread(new Kuryr("Pepa", sklad,pocetPrevozu)));
+
+
+
 
 
 
