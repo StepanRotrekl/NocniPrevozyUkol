@@ -16,6 +16,19 @@ public class Sklad {
         pripravKanistry++;
     }
 
+    public void removeTrasa(){
+        trasy--;
+    }
+    public void removeBaliky(){
+        baliky--;
+    }
+    public void removePripravKanistry(){
+        pripravKanistry--;
+    }
+
+
+
+
     public int getTrasy() {
         return trasy;
     }

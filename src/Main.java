@@ -21,7 +21,7 @@ void main() {
 
 
     ArrayList<Thread> delnici = new ArrayList();
-    delnici.add(new Thread(new Kuryr("Pepa", sklad,pocetPrevozu)));
+    delnici.add(new Thread(new Kuryr("Pepa", sklad)));
 
 
 

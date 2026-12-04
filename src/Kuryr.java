@@ -9,7 +9,11 @@ public class Kuryr extends Pracovnik implements Runnable {
     @Override
     public void run() {
 
+        while (sklad.getOdeslaneDeliveries()<= sklad.expectedDeliveries) {
+            if(sklad.getTrasy()>0){
 
+            }
+        }
 
 
     }
