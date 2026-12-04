@@ -10,7 +10,10 @@ public class Kuryr extends Pracovnik implements Runnable {
     public void run() {
 
         while (sklad.getOdeslaneDeliveries()<= sklad.expectedDeliveries) {
-            if(sklad.getTrasy()>0){
+            if(sklad.getTrasy()>0 && sklad.getBaliky()>0 && sklad.getPripravKanistry()>0){
+                sklad.removePripravKanistry();
+                sklad.removeBaliky();
+                sklad.removePripravKanistry();
 
             }
         }

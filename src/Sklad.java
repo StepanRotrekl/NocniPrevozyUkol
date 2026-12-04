@@ -25,6 +25,12 @@ public class Sklad {
     public void removePripravKanistry(){
         pripravKanistry--;
     }
+    public void addDeliveries(){
+        odeslaneDeliveries++;
+    }
+    public void removeDeliveries(){
+        expectedDeliveries--;
+    }
 
 
 
